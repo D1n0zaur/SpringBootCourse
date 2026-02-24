@@ -1,4 +1,4 @@
-package school.novozheev.reservation_system;
+package school.novozheev.reservation_system.DTO;
 
 public enum ReservationStatus {
     PENDING,
